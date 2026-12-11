@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.png" alt="ZimRec" width="100%"></p>
+
 # ZimRec — Audio Recorder
 
 [![Release](https://img.shields.io/github/v/release/Zimberkik/Audio-Recorder?label=download&color=2ea44f)](https://github.com/Zimberkik/Audio-Recorder/releases/latest)
