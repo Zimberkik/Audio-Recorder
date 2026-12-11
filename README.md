@@ -4,6 +4,9 @@
 
 [![Release](https://img.shields.io/github/v/release/Zimberkik/Audio-Recorder?label=download&color=2ea44f)](https://github.com/Zimberkik/Audio-Recorder/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
+![ffmpeg](https://img.shields.io/badge/ffmpeg-bundled-2ea44f?style=flat-square)
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 A tiny Windows audio recorder: system sound, microphone, or both. Global hotkeys, mp3/ogg/wav, auto-numbered files. **ffmpeg is bundled — nothing to install.**
 
